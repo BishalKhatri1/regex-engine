@@ -77,8 +77,8 @@ match?" (see [Known limitations](#known-limitations)).
 You need **Python 3.8 or newer**. There is nothing to install.
 
 ```bash
-git clone <your-repo-url>
-cd regexengine
+git clone https://github.com/BishalKhatri1/regex-engine.git
+cd regex-engine
 ```
 
 ### Use it from the command line
@@ -284,7 +284,7 @@ this project they always give the same answer, and the tests check that.
 ## Project structure
 
 ```
-regexengine/
+regex-engine/
 ├── lexer.py                 # Stage 1: pattern text  -> tokens
 ├── Parser.py                # Stage 2: tokens        -> AST (tree)
 ├── ast_nodes.py             #          the node classes used by the AST
